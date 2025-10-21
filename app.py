@@ -6,7 +6,7 @@ import os
 from faster_whisper import WhisperModel
 from model_providers import get_provider
 
-app = FastAPI(title="Doctor Speech to Report Generator")
+app = FastAPI(title="MediVoiceScribe - AI Medical Transcription")
 
 # Load Whisper model
 whisper_model = WhisperModel("medium", device="cpu", compute_type="int8")
@@ -63,7 +63,7 @@ async def get_home():
     <head>
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <title>Doctor Speech to Report - Medical Transcription AI</title>
+        <title>MediVoiceScribe - Clinical Speech-to-Structured-Report AI</title>
         <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
         <style>
             * {
@@ -400,8 +400,8 @@ async def get_home():
     <body>
         <div class="container">
             <header class="header">
-                <h1><i class="fas fa-stethoscope"></i> Doctor Speech to Report</h1>
-                <p>AI-Powered Medical Transcription & Report Generation</p>
+                <h1><i class="fas fa-stethoscope"></i> MediVoiceScribe</h1>
+                <p>Clinical Speech-to-Structured-Report AI</p>
             </header>
 
             <div class="main-content">

@@ -1,6 +1,6 @@
-# Doctor Speech to Report Generator
+# MediVoiceScribe
 
-A FastAPI web application that converts doctor's speech into structured medical reports using speech-to-text and Large Language Models.
+Clinical Speech-to-Structured-Report AI - A FastAPI web application that converts doctor's voice into organized medical documentation using advanced speech-to-text and Large Language Models.
 
 ## Features
 
