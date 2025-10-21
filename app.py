@@ -15,9 +15,6 @@ whisper_model = WhisperModel("medium", device="cpu", compute_type="int8")
 llm_provider = get_provider("openrouter")
 default_model = "google/gemini-2.0-flash-exp:free"  # Free tier model
 
-# Mount static files
-app.mount("/static", StaticFiles(directory="static"), name="static")
-
 def transcribe_audio(audio_bytes: bytes) -> str:
     """Transcribe audio bytes using Faster Whisper"""
     with tempfile.NamedTemporaryFile(suffix=".wav", delete=False) as tmp:

@@ -18,12 +18,23 @@ A FastAPI web application that converts doctor's speech into structured medical 
 ## Installation
 
 1. Clone this repository
-2. Install dependencies:
+2. Create a virtual environment:
+   ```bash
+   python3 -m venv venv
+   ```
+
+3. Activate the virtual environment:
+   ```bash
+   source venv/bin/activate  # On macOS/Linux
+   # venv\Scripts\activate on Windows
+   ```
+
+4. Install dependencies:
    ```bash
    pip install -r requirements.txt
    ```
 
-3. Set up environment variables:
+5. Set up environment variables:
    Create a `.env` file or set the environment variable:
    ```bash
    export OPENROUTER_API_KEY=your_openrouter_api_key_here
