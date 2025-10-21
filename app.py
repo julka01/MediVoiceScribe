@@ -74,155 +74,143 @@ async def get_home():
 
             body {
                 font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
-                background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+                background-color: #f8fafc;
                 min-height: 100vh;
-                color: #333;
+                color: #334155;
                 line-height: 1.6;
             }
 
             .container {
-                max-width: 1200px;
+                max-width: 1100px;
                 margin: 0 auto;
-                padding: 20px;
+                padding: 32px 24px;
             }
 
             .header {
                 text-align: center;
-                margin-bottom: 40px;
+                margin-bottom: 48px;
             }
 
             .header h1 {
-                color: white;
-                font-size: 2.5em;
-                margin-bottom: 10px;
-                text-shadow: 0 2px 4px rgba(0,0,0,0.3);
+                font-size: 2.25em;
+                font-weight: 700;
+                color: #1e293b;
+                margin-bottom: 8px;
             }
 
             .header p {
-                color: rgba(255,255,255,0.9);
-                font-size: 1.2em;
+                color: #64748b;
+                font-size: 1.1em;
+                font-weight: 400;
             }
 
             .main-content {
                 display: grid;
                 grid-template-columns: 1fr 1fr;
-                gap: 30px;
-                margin-bottom: 40px;
+                gap: 24px;
+                margin-bottom: 48px;
             }
 
             .card {
                 background: white;
-                border-radius: 20px;
-                padding: 30px;
-                box-shadow: 0 20px 40px rgba(0,0,0,0.1);
-                transition: transform 0.3s ease, box-shadow 0.3s ease;
-                border: 2px solid transparent;
+                border-radius: 12px;
+                padding: 32px;
+                box-shadow: 0 1px 3px rgba(0,0,0,0.1), 0 1px 2px rgba(0,0,0,0.06);
+                border: 1px solid #e2e8f0;
+                transition: box-shadow 0.2s ease;
             }
 
             .card:hover {
-                transform: translateY(-5px);
-                box-shadow: 0 30px 60px rgba(0,0,0,0.2);
-            }
-
-            .card.upload-card {
-                background: linear-gradient(135deg, #fff 0%, #f8f9ff 100%);
-            }
-
-            .card.record-card {
-                background: linear-gradient(135deg, #fff 0%, #fff5f5 100%);
+                box-shadow: 0 4px 6px rgba(0,0,0,0.07), 0 2px 4px rgba(0,0,0,0.06);
             }
 
             .card h3 {
-                color: #2c3e50;
-                margin-bottom: 20px;
-                font-size: 1.5em;
+                font-size: 1.25em;
+                font-weight: 600;
+                color: #1e293b;
+                margin-bottom: 24px;
                 display: flex;
                 align-items: center;
-                gap: 10px;
+                gap: 12px;
             }
 
             .card h3 i {
-                color: #3498db;
-            }
-
-            .record-card h3 i {
-                color: #e74c3c;
+                color: #3b82f6;
             }
 
             .upload-area {
-                border: 2px dashed #bdc3c7;
-                border-radius: 15px;
-                padding: 40px;
+                border: 2px dashed #cbd5e1;
+                border-radius: 8px;
+                padding: 32px;
                 text-align: center;
-                transition: all 0.3s ease;
                 cursor: pointer;
-                background: rgba(52, 152, 219, 0.05);
+                background: #f8fafc;
+                transition: all 0.2s ease;
             }
 
             .upload-area:hover {
-                border-color: #3498db;
-                background: rgba(52, 152, 219, 0.1);
+                border-color: #94a3b8;
+                background: #f1f5f9;
             }
 
             .upload-area.dragover {
-                border-color: #2ecc71;
-                background: rgba(46, 204, 113, 0.1);
+                border-color: #22c55e;
+                background: #f0fdf4;
             }
 
             .upload-area i {
-                font-size: 3em;
-                color: #7f8c8d;
-                margin-bottom: 15px;
+                font-size: 2.5em;
+                color: #94a3b8;
+                margin-bottom: 12px;
                 display: block;
             }
 
             .upload-area p {
-                color: #7f8c8d;
-                margin-bottom: 10px;
+                color: #64748b;
+                margin-bottom: 8px;
+                font-weight: 500;
             }
 
             .file-info {
-                font-size: 0.9em;
-                color: #95a5a6;
+                font-size: 0.875em;
+                color: #64748b;
             }
 
             .file-name {
-                font-weight: bold;
-                color: #2c3e50;
+                font-weight: 600;
+                color: #334155;
             }
 
             .record-controls {
                 display: flex;
                 flex-direction: column;
-                gap: 20px;
+                gap: 16px;
                 align-items: center;
             }
 
             .record-buttons {
                 display: flex;
-                gap: 15px;
+                gap: 12px;
                 align-items: center;
             }
 
             .btn {
-                padding: 15px 30px;
+                padding: 12px 24px;
                 border: none;
-                border-radius: 50px;
-                font-size: 1em;
-                font-weight: 600;
+                border-radius: 8px;
+                font-size: 0.95em;
+                font-weight: 500;
                 cursor: pointer;
-                transition: all 0.3s ease;
+                transition: all 0.2s ease;
                 display: flex;
                 align-items: center;
                 gap: 8px;
-                min-width: 140px;
+                min-width: 120px;
                 justify-content: center;
-                box-shadow: 0 4px 15px rgba(0,0,0,0.1);
             }
 
             .btn:hover {
-                transform: translateY(-2px);
-                box-shadow: 0 6px 20px rgba(0,0,0,0.15);
+                transform: translateY(-1px);
             }
 
             .btn:active {
@@ -230,133 +218,152 @@ async def get_home():
             }
 
             .btn:disabled {
-                opacity: 0.6;
+                opacity: 0.5;
                 cursor: not-allowed;
                 transform: none;
             }
 
             .btn-primary {
-                background: #3498db;
+                background: #3b82f6;
                 color: white;
             }
 
             .btn-success {
-                background: #27ae60;
+                background: #22c55e;
                 color: white;
             }
 
             .btn-danger {
-                background: #e74c3c;
+                background: #ef4444;
                 color: white;
             }
 
             .btn-secondary {
-                background: #95a5a6;
+                background: #6b7280;
                 color: white;
             }
 
             .status {
-                text-align: center;
-                padding: 10px;
-                border-radius: 25px;
+                padding: 8px 16px;
+                border-radius: 6px;
+                font-size: 0.875em;
                 font-weight: 500;
-                margin-top: 10px;
-                min-height: 20px;
+                margin-top: 16px;
+                text-align: center;
             }
 
             .status.ready {
-                background: #3498db;
-                color: white;
+                background: #dbeafe;
+                color: #1e40af;
             }
 
             .status.recording {
-                background: #e74c3c;
-                color: white;
-                animation: pulse 1s infinite;
+                background: #fecaca;
+                color: #dc2626;
             }
 
             .status.processing {
-                background: #f39c12;
-                color: white;
-                animation: pulse 1s infinite;
+                background: #fef3c7;
+                color: #d97706;
             }
 
             .status.success {
-                background: #27ae60;
-                color: white;
-            }
-
-            @keyframes pulse {
-                0% { opacity: 1; }
-                50% { opacity: 0.7; }
-                100% { opacity: 1; }
+                background: #d1fae5;
+                color: #047857;
             }
 
             .results-section {
-                grid-column: 1 / -1;
                 display: none;
+                margin-top: 48px;
             }
 
             .results-container {
                 display: grid;
                 grid-template-columns: 1fr 1fr;
-                gap: 30px;
+                gap: 24px;
             }
 
             .result-card {
                 background: white;
-                border-radius: 15px;
-                padding: 25px;
-                border: 2px solid #3498db;
+                border-radius: 12px;
+                padding: 24px;
+                border: 1px solid #e2e8f0;
+                box-shadow: 0 1px 3px rgba(0,0,0,0.1), 0 1px 2px rgba(0,0,0,0.06);
             }
 
             .result-card h4 {
-                color: #2c3e50;
-                margin-bottom: 15px;
-                font-size: 1.2em;
-                border-bottom: 2px solid #3498db;
-                padding-bottom: 10px;
+                font-size: 1.125em;
+                font-weight: 600;
+                color: #1e293b;
+                margin-bottom: 16px;
+                display: flex;
+                align-items: center;
+                gap: 8px;
+            }
+
+            .result-card h4 i {
+                color: #3b82f6;
             }
 
             .transcription-content {
-                font-family: 'Courier New', monospace;
-                background: #f8f9fa;
-                padding: 15px;
-                border-radius: 10px;
+                font-family: 'Menlo', 'Monaco', 'Courier New', monospace;
+                background: #f8fafc;
+                padding: 16px;
+                border-radius: 6px;
+                border: 1px solid #e2e8f0;
                 white-space: pre-wrap;
                 line-height: 1.5;
+                font-size: 0.875em;
                 max-height: 300px;
                 overflow-y: auto;
+                color: #334155;
             }
 
             .report-content {
-                background: #f8f9fa;
-                padding: 15px;
-                border-radius: 10px;
+                background: #f8fafc;
+                padding: 16px;
+                border-radius: 6px;
+                border: 1px solid #e2e8f0;
                 white-space: pre-wrap;
                 line-height: 1.6;
+                font-size: 0.875em;
                 max-height: 300px;
                 overflow-y: auto;
+                color: #334155;
             }
 
             .progress-bar {
                 display: none;
-                margin-top: 20px;
+                margin-bottom: 24px;
+                background: white;
+                padding: 24px;
+                border-radius: 12px;
+                border: 1px solid #e2e8f0;
+                box-shadow: 0 1px 3px rgba(0,0,0,0.1), 0 1px 2px rgba(0,0,0,0.06);
             }
 
             .progress-bar .bar {
-                height: 8px;
-                background: #ecf0f1;
-                border-radius: 4px;
+                height: 6px;
+                background: #e2e8f0;
+                border-radius: 3px;
                 overflow: hidden;
             }
 
             .progress-bar .fill {
                 height: 100%;
-                background: linear-gradient(90deg, #3498db, #2980b9);
+                background: #3b82f6;
                 width: 0%;
                 transition: width 0.3s ease;
-                border-radius: 4px;
+                border-radius: 3px;
+            }
+
+            .progress-bar::before {
+                content: 'Processing Audio...';
+                font-size: 0.875em;
+                color: #64748b;
+                font-weight: 500;
+                margin-bottom: 12px;
+                display: block;
             }
 
             .error-message {
